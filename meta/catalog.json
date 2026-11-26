@@ -374,6 +374,7 @@
   "sparkles": { "category": "interface", "keywords": ["magic", "new", "shine", "stars", "generate"] },
   "spider": { "category": "nature", "keywords": ["halloween", "insect", "creepy", "animal"] },
   "spider-web": { "category": "nature", "keywords": ["web", "halloween", "cobweb", "trap", "net"] },
+  "spider-web-full": { "category": "nature", "keywords": ["web", "halloween", "cobweb", "spider", "net"] },
   "spinner": { "category": "interface", "keywords": ["loading", "loader", "wait", "progress"] },
   "spoiler": { "category": "interface", "keywords": ["hidden", "blur", "sensitive", "reveal", "secret text", "nsfw", "mature"] },
   "square": { "category": "interface", "keywords": ["checkbox off", "shape", "stop", "empty"] },
