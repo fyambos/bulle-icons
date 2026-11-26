@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M4 18L8 12L12.5 14L13.656 11.687"/>
-  <path d="M18.562 8.601L20 9.5"/>
-  <path d="M16 3Q17.04 5.96 20 7Q17.04 8.04 16 11Q14.96 8.04 12 7Q14.96 5.96 16 3z" fill="currentColor" stroke="none"/>
-  <circle cx="4" cy="18" r="1.75" fill="currentColor" stroke="none"/>
-  <circle cx="8" cy="12" r="1.75" fill="currentColor" stroke="none"/>
-  <circle cx="12.5" cy="14" r="1.75" fill="currentColor" stroke="none"/>
-  <circle cx="20" cy="9.5" r="1.75" fill="currentColor" stroke="none"/>
+  <circle cx="4.5" cy="6.5" r="1.75"/>
+  <circle cx="11" cy="8" r="1.75"/>
+  <circle cx="19" cy="12.5" r="1.75"/>
+  <circle cx="12.5" cy="19.5" r="1.75"/>
+  <path d="M6.55 6.97L8.95 7.53"/>
+  <path d="M12.83 9.03L17.17 11.47"/>
+  <path d="M17.57 14.04L13.93 17.96"/>
+  <path d="M11.27 10.08L11.61 12.66"/>
+  <path d="M11.89 14.84L12.23 17.42"/>
+  <path d="M4.16 12.43A0.63 0.63 0 0 1 5.34 12.43L5.88 13.82A0.46 0.46 0 0 0 6.28 14.12L7.78 14.2A0.63 0.63 0 0 1 8.14 15.32L6.98 16.26A0.46 0.46 0 0 0 6.82 16.74L7.21 18.19A0.63 0.63 0 0 1 6.26 18.88L5 18.06A0.46 0.46 0 0 0 4.5 18.06L3.24 18.88A0.63 0.63 0 0 1 2.29 18.19L2.68 16.74A0.46 0.46 0 0 0 2.52 16.26L1.36 15.32A0.63 0.63 0 0 1 1.72 14.2L3.22 14.12A0.46 0.46 0 0 0 3.62 13.82z" fill="currentColor" stroke="none"/>
+  <circle cx="18" cy="4.5" r="1.1" fill="currentColor" stroke="none"/>
 </svg>
