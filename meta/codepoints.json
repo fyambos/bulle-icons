@@ -544,5 +544,8 @@
   "clock-check-fill": 60191,
   "clock-exclamation-fill": 60192,
   "santa-hat-fill": 60193,
-  "tombstone-fill": 60194
+  "tombstone-fill": 60194,
+  "calendar-fill": 60195,
+  "eye-fill": 60196,
+  "file-fill": 60197
 }
