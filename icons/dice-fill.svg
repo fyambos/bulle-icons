@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="#fff" stroke="none"/>
+    <path d="M1.82 7L11.63 12.65L12.37 11.35L2.56 5.7z" fill="#000" stroke="none"/>
+    <path d="M12.37 12.65L22.18 7L21.44 5.7L11.63 11.35z" fill="#000" stroke="none"/>
+    <path d="M11.25 12L11.25 23.3L12.75 23.3L12.75 12z" fill="#000" stroke="none"/>
+    <circle cx="12" cy="12" r="0.75" fill="#000" stroke="none"/>
+    <circle cx="12" cy="6.24" r="1.1" fill="#000" stroke="none"/>
+    <circle cx="4.76" cy="11" r="1.1" fill="#000" stroke="none"/>
+    <circle cx="9.24" cy="18.76" r="1.1" fill="#000" stroke="none"/>
+    <circle cx="19.24" cy="11" r="1.1" fill="#000" stroke="none"/>
+    <circle cx="17" cy="14.88" r="1.1" fill="#000" stroke="none"/>
+    <circle cx="14.76" cy="18.76" r="1.1" fill="#000" stroke="none"/>
+  </mask>
+  <path d="M9.92 3.698Q12 2.5 14.08 3.698L18.17 6.052Q20.25 7.25 20.25 9.65L20.25 14.35Q20.25 16.75 18.17 17.948L14.08 20.302Q12 21.5 9.92 20.302L5.83 17.948Q3.75 16.75 3.75 14.35L3.75 9.65Q3.75 7.25 5.83 6.052z" fill="currentColor" mask="url(#cut)"/>
+</svg>

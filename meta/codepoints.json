@@ -559,5 +559,20 @@
   "file-attach-fill": 60206,
   "file-exclamation-fill": 60207,
   "file-lock-fill": 60208,
-  "file-off-fill": 60209
+  "file-off-fill": 60209,
+  "book-fill": 60210,
+  "briefcase-fill": 60211,
+  "cloud-fill": 60212,
+  "credit-card-fill": 60213,
+  "crown-fill": 60214,
+  "drop-fill": 60215,
+  "file-text-fill": 60216,
+  "flame-fill": 60217,
+  "gamepad-fill": 60218,
+  "lightbulb-fill": 60219,
+  "smartphone-fill": 60220,
+  "archive-fill": 60221,
+  "database-fill": 60222,
+  "dice-fill": 60223,
+  "gem-fill": 60224
 }
