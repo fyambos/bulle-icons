@@ -513,5 +513,20 @@
   "coffee-fill": 60160,
   "coffin-fill": 60161,
   "crystal-ball-fill": 60162,
-  "dice-flat-fill": 60163
+  "dice-flat-fill": 60163,
+  "door-fill": 60164,
+  "ghost-fill": 60165,
+  "gifts-fill": 60166,
+  "grid-3x2-frame-fill": 60167,
+  "grid-3x2-tall-frame-fill": 60168,
+  "medal-fill": 60169,
+  "octagon-exclamation-fill": 60170,
+  "pause-circle-fill": 60171,
+  "pennant-fill": 60172,
+  "play-squares-fill": 60173,
+  "potion-fill": 60174,
+  "pumpkin-fill": 60175,
+  "robot-fill": 60176,
+  "moon-star-fill": 60177,
+  "hand-fill": 60178
 }
