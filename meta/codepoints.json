@@ -547,5 +547,17 @@
   "tombstone-fill": 60194,
   "calendar-fill": 60195,
   "eye-fill": 60196,
-  "file-fill": 60197
+  "file-fill": 60197,
+  "book-sparkle-fill": 60198,
+  "calendar-check-fill": 60199,
+  "calendar-clock-fill": 60200,
+  "calendar-heart-fill": 60201,
+  "calendar-plus-fill": 60202,
+  "calendar-x-fill": 60203,
+  "eye-check-fill": 60204,
+  "eye-exclamation-fill": 60205,
+  "file-attach-fill": 60206,
+  "file-exclamation-fill": 60207,
+  "file-lock-fill": 60208,
+  "file-off-fill": 60209
 }
