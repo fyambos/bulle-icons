@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
     <rect width="24" height="24" fill="#fff" stroke="none"/>
-    <path d="M1.5 12.4h11.5a0.5 0.5 0 0 1 0.5 0.5v0.10000000000000009a0.5 0.5 0 0 1-0.5 0.5h-11.5a0.5 0.5 0 0 1-0.5-0.5v-0.10000000000000009a0.5 0.5 0 0 1 0.5-0.5z" fill="#000" stroke="none"/>
-    <path d="M7.5 10h0a0.6 0.6 0 0 1 0.6 0.6v10.8a0.6 0.6 0 0 1-0.6 0.6h-0a0.6 0.6 0 0 1-0.6-0.6v-10.8a0.6 0.6 0 0 1 0.6-0.6z" fill="#000" stroke="none"/>
-    <path d="M18 13.5h0a0.6 0.6 0 0 1 0.6 0.6v7.8a0.6 0.6 0 0 1-0.6 0.6h-0a0.6 0.6 0 0 1-0.6-0.6v-7.8a0.6 0.6 0 0 1 0.6-0.6z" fill="#000" stroke="none"/>
+    <rect x="0" y="12.4" width="13.5" height="1" fill="#000" stroke="none"/>
+    <path d="M6.9 24V10.6a0.6 0.6 0 0 1 1.2 0V24z" fill="#000" stroke="none"/>
+    <path d="M17.4 24V14.1a0.6 0.6 0 0 1 1.2 0V24z" fill="#000" stroke="none"/>
   </mask>
   <rect x="2.5" y="9" width="10" height="3.5" rx="1.25" fill="currentColor" mask="url(#cut)"/>
   <path d="M3.75 12.5v7a1.5 1.5 0 0 0 1.5 1.5h4.5a1.5 1.5 0 0 0 1.5-1.5v-7z" fill="currentColor" mask="url(#cut)"/>
