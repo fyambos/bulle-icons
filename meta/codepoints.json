@@ -528,5 +528,21 @@
   "pumpkin-fill": 60175,
   "robot-fill": 60176,
   "moon-star-fill": 60177,
-  "hand-fill": 60178
+  "hand-fill": 60178,
+  "seal-exclamation-fill": 60179,
+  "seal-fill": 60180,
+  "shield-ban-fill": 60181,
+  "siren-fill": 60182,
+  "snowman-fill": 60183,
+  "spaceship-fill": 60184,
+  "sparkle-fill": 60185,
+  "spider-fill": 60186,
+  "stars-fill": 60187,
+  "stop-circle-fill": 60188,
+  "tree-fill": 60189,
+  "ufo-fill": 60190,
+  "clock-check-fill": 60191,
+  "clock-exclamation-fill": 60192,
+  "santa-hat-fill": 60193,
+  "tombstone-fill": 60194
 }
