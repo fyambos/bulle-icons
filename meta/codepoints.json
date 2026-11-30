@@ -498,5 +498,20 @@
   "align-left-2": 60145,
   "align-right-2": 60146,
   "card": 60147,
-  "heading-bold": 60148
+  "heading-bold": 60148,
+  "alien-fill": 60149,
+  "award-fill": 60150,
+  "balloon-fill": 60151,
+  "book-bookmark-fill": 60152,
+  "book-closed-fill": 60153,
+  "cake-fill": 60154,
+  "cake-slice-fill": 60155,
+  "candle-fill": 60156,
+  "candy-fill": 60157,
+  "castle-fill": 60158,
+  "christmas-tree-fill": 60159,
+  "coffee-fill": 60160,
+  "coffin-fill": 60161,
+  "crystal-ball-fill": 60162,
+  "dice-flat-fill": 60163
 }
