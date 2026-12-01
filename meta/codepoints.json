@@ -588,5 +588,14 @@
   "moon-fill": 60235,
   "palette-fill": 60236,
   "paw-fill": 60237,
-  "phone-fill": 60238
+  "phone-fill": 60238,
+  "cart-fill": 60239,
+  "shield-check-fill": 60240,
+  "shield-fill": 60241,
+  "shirt-fill": 60242,
+  "stack-fill": 60243,
+  "sun-fill": 60244,
+  "table-fill": 60245,
+  "trophy-fill": 60246,
+  "umbrella-fill": 60247
 }
