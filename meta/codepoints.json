@@ -574,5 +574,19 @@
   "archive-fill": 60221,
   "database-fill": 60222,
   "dice-fill": 60223,
-  "gem-fill": 60224
+  "gem-fill": 60224,
+  "flask-fill": 60225,
+  "gift-fill": 60226,
+  "globe-fill": 60227,
+  "headphones-fill": 60228,
+  "hourglass-fill": 60229,
+  "id-card-fill": 60230,
+  "key-fill": 60231,
+  "keyboard-fill": 60232,
+  "leaf-fill": 60233,
+  "microphone-fill": 60234,
+  "moon-fill": 60235,
+  "palette-fill": 60236,
+  "paw-fill": 60237,
+  "phone-fill": 60238
 }
