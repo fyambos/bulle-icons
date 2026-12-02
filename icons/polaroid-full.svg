@@ -1,4 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="4" y="2.5" width="16" height="19" rx="2.5"/>
-  <rect x="7" y="5.5" width="10" height="10" rx="1" fill="currentColor"/>
+  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="#fff" stroke="none"/>
+    <circle cx="8.5" cy="8" r="1.5" fill="#000" stroke="none"/>
+    <path d="M8 15l4.900-5.440a.800.800 0 0 1 1.200 0L19 15z" fill="#000" stroke="none"/>
+  </mask>
+  <path d="M3.500 16V7a4 4 0 0 1 4-4h9a4 4 0 0 1 4 4v9z" fill="currentColor" mask="url(#cut)"/>
+  <path d="M3.500 16v1a4 4 0 0 0 4 4h9a4 4 0 0 0 4-4v-1"/>
 </svg>

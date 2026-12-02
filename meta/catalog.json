@@ -822,6 +822,7 @@
   "trophy": { "category": "objects", "keywords": ["win", "award", "leaderboard", "rank", "prize"] },
   "truck": { "category": "commerce", "keywords": ["delivery", "shipping", "lorry", "transport"] },
   "tv": { "category": "media", "keywords": ["television", "screen", "show", "watch", "stream"] },
+  "tv-retro": { "category": "media", "keywords": ["television", "screen", "show", "watch", "vintage"] },
   "twins": { "category": "people", "keywords": ["identical", "brothers", "sisters", "siblings", "same"] },
   "ufo": { "category": "objects", "keywords": ["flying saucer", "alien", "space", "science fiction", "scifi"] },
   "umbrella": { "category": "nature", "keywords": ["rain", "weather", "protection", "cover"] },
