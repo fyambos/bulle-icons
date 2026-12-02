@@ -1042,5 +1042,7 @@
   "image-pencil": 60689,
   "pencil-square-fill": 60690,
   "paper-plane-tilted": 60691,
-  "paper-plane-tilted-fill": 60692
+  "paper-plane-tilted-fill": 60692,
+  "enter": 60693,
+  "leave": 60694
 }
