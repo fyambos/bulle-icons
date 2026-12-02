@@ -498,6 +498,7 @@
   "mace": { "category": "objects", "keywords": ["club", "spiked", "weapon", "warrior"] },
   "magnifier": { "category": "interface", "keywords": ["search", "find", "lookup", "explore"] },
   "magnifier-fat": { "category": "interface", "keywords": ["search", "find", "lookup", "explore", "bold", "thick"] },
+  "magnifier-large": { "category": "interface", "keywords": ["search", "find", "lookup", "explore", "big lens"] },
   "magnifier-minus": { "category": "interface", "keywords": ["zoom out", "reduce", "search"] },
   "magnifier-plus": { "category": "interface", "keywords": ["zoom in", "enlarge", "search"] },
   "mailbox": { "category": "communication", "keywords": ["mail", "post", "letters", "delivery"] },
