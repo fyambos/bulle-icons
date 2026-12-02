@@ -546,6 +546,7 @@
   "palette": { "category": "interface", "keywords": ["color", "colour", "theme", "paint", "art"] },
   "panorama": { "category": "media", "keywords": ["wide photo", "landscape", "view", "360"] },
   "paper-plane": { "category": "communication", "keywords": ["send", "message", "direct", "share"] },
+  "paper-plane-tilted": { "category": "communication", "keywords": ["send", "message", "direct", "share"] },
   "paperclip": { "category": "files", "keywords": ["attach", "attachment", "file", "clip"] },
   "paralyzed": { "category": "people", "keywords": ["frozen", "stuck", "status", "still"] },
   "parent-child": { "category": "people", "keywords": ["father", "mother", "son", "daughter", "family"] },
