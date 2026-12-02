@@ -1045,5 +1045,10 @@
   "paper-plane-tilted-fill": 60692,
   "enter": 60693,
   "leave": 60694,
-  "magnifier-large": 60695
+  "magnifier-large": 60695,
+  "gif": 60696,
+  "play-circle-outline": 60697,
+  "play-portrait-outline": 60698,
+  "play-smartphone-outline": 60699,
+  "play-squares-outline": 60700
 }
