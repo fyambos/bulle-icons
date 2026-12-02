@@ -1033,5 +1033,10 @@
   "zombie": 60680,
   "golem": 60681,
   "dragon": 60682,
-  "pig": 60683
+  "pig": 60683,
+  "magnifier-fat": 60684,
+  "play-portrait": 60685,
+  "play-portrait-fill": 60686,
+  "play-smartphone": 60687,
+  "play-smartphone-fill": 60688
 }
