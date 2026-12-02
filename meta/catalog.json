@@ -771,6 +771,7 @@
   "strikethrough": { "category": "text", "keywords": ["format", "cross out", "delete", "typography"] },
   "stroller": { "category": "people", "keywords": ["baby", "pram", "parent", "child"] },
   "stunned": { "category": "people", "keywords": ["dizzy", "knocked out", "status", "stars"] },
+  "subtitles": { "category": "media", "keywords": ["captions", "lines", "dialogue", "video"] },
   "summon": { "category": "objects", "keywords": ["summoning circle", "ritual", "spell", "magic"] },
   "sun": { "category": "nature", "keywords": ["day", "light mode", "bright", "weather", "sunny"] },
   "sunrise": { "category": "nature", "keywords": ["dawn", "morning", "sun up", "daybreak"] },
