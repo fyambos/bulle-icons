@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="#fff" stroke="none"/>
+    <circle cx="6.25" cy="18.75" r="4" fill="#000" stroke="none"/>
+    <circle cx="17.75" cy="18.75" r="4" fill="#000" stroke="none"/>
+  </mask>
+  <ellipse cx="12" cy="11" rx="7.5" ry="6" mask="url(#cut)"/>
+  <ellipse cx="12" cy="11" rx="3" ry="6"/>
+  <path d="M12 5V3.5"/>
+  <path d="M12 2.75c.75-.25 1.5-.25 2.25.25"/>
+  <path d="M9 18.75h6"/>
+  <circle cx="6.25" cy="18.75" r="2.25"/>
+  <circle cx="17.75" cy="18.75" r="2.25"/>
+</svg>
