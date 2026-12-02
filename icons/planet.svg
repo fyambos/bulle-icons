@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-    <rect width="24" height="24" fill="#fff" stroke="none"/>
-    <path d="M4.95 14.57a7.5 7.5 0 0 1 14.1-5.14z" fill="#000" stroke="none"/>
-  </mask>
-  <circle cx="12" cy="12" r="6"/>
-  <path d="M2.6 15.42a3.6 10 70 1 0 18.8-6.84 3.6 10 70 1 0-18.8 6.84z" mask="url(#cut)"/>
+  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M5.16 16.79A8.35 8.35 0 0 1 18.84 7.21z" fill="#000" stroke="none"/></mask>
+  <circle cx="12" cy="12" r="6.75"/>
+  <path d="M3.19 18.17A10.73 2.99 -35 1 0 20.81 5.83 10.73 2.99 -35 1 0 3.19 18.17z" mask="url(#cut)"/>
 </svg>
