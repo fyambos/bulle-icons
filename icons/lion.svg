@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="#fff" stroke="none"/>
+    <path d="M6 10.5a6 5.5 0 0 1 12 0c0 4-2.9 7.25-6 7.25s-6-3.25-6-7.25z" fill="#000" stroke="none"/>
+    <circle cx="5" cy="4.75" r="1.1" fill="#000" stroke="none"/>
+    <circle cx="19" cy="4.75" r="1.1" fill="#000" stroke="none"/>
+  </mask>
+  <path d="M11.61 2.62A1.2 1.2 0 0 0 12.39 2.62L13.96 2.08A1.2 1.2 0 0 1 14.98 2.2L17.21 3.57A1.2 1.2 0 0 0 17.29 3.62L19.4 4.7A1.2 1.2 0 0 1 20.06 5.67L20.22 7.61A1.2 1.2 0 0 0 20.5 8.29L21.95 9.99A1.2 1.2 0 0 1 21.96 11.53L21.09 12.59A1.2 1.2 0 0 0 20.82 13.52L21.1 15.48A1.2 1.2 0 0 1 20.27 16.8L18.49 17.35A1.2 1.2 0 0 0 17.77 17.96L16.87 19.76A1.2 1.2 0 0 1 15.68 20.42L14.67 20.32A1.2 1.2 0 0 0 13.59 20.79L12.96 21.63A1.2 1.2 0 0 1 11.04 21.63L10.41 20.79A1.2 1.2 0 0 0 9.33 20.32L8.32 20.42A1.2 1.2 0 0 1 7.13 19.76L6.23 17.96A1.2 1.2 0 0 0 5.51 17.35L3.73 16.8A1.2 1.2 0 0 1 2.9 15.48L3.18 13.52A1.2 1.2 0 0 0 2.91 12.59L2.04 11.53A1.2 1.2 0 0 1 2.05 9.99L3.5 8.29A1.2 1.2 0 0 0 3.78 7.61L3.94 5.67A1.2 1.2 0 0 1 4.6 4.7L6.71 3.62A1.2 1.2 0 0 0 6.79 3.57L9.02 2.2A1.2 1.2 0 0 1 10.04 2.08z" fill="currentColor" stroke="none" mask="url(#cut)"/>
+  <circle cx="5" cy="4.75" r="2.75" fill="currentColor" stroke="none" mask="url(#cut)"/>
+  <circle cx="19" cy="4.75" r="2.75" fill="currentColor" stroke="none" mask="url(#cut)"/>
+  <circle cx="9.5" cy="10.75" r="1.25" fill="currentColor" stroke="none"/>
+  <circle cx="14.5" cy="10.75" r="1.25" fill="currentColor" stroke="none"/>
+  <path d="M10.99 13.29A0.65 0.65 0 0 1 11.47 12.2L12.53 12.2A0.65 0.65 0 0 1 13.01 13.29L12.48 13.87A0.65 0.65 0 0 1 11.52 13.87z" fill="currentColor" stroke="none"/>
+  <rect x="11.4" y="13.2" width="1.2" height="2.9" rx="0.6" fill="currentColor" stroke="none"/>
+</svg>

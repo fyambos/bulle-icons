@@ -996,5 +996,11 @@
   "zodiac-sagittarius": 60643,
   "zodiac-scorpio": 60644,
   "zodiac-taurus": 60645,
-  "zodiac-virgo": 60646
+  "zodiac-virgo": 60646,
+  "bull": 60647,
+  "crab": 60648,
+  "goat": 60649,
+  "lion": 60650,
+  "scorpion": 60651,
+  "flower-crown": 60652
 }
