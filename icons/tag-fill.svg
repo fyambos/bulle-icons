@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
     <rect width="24" height="24" fill="#fff" stroke="none"/>
-    <circle cx="8.62" cy="8.62" r="1.5" fill="#000" stroke="none"/>
+    <circle cx="8.5" cy="8.5" r="1.6" fill="#000" stroke="none"/>
   </mask>
-  <path d="M4.255 5.225a0.97 0.97 0 0 1 0.97-0.97h6.402a1.94 1.94 0 0 1 1.358 0.582l7.663 7.663a1.94 1.94 0 0 1 0 2.716l-5.141 5.141a1.94 1.94 0 0 1-2.716 0L4.837 12.403A1.94 1.94 0 0 1 4.255 11.045z" fill="currentColor" mask="url(#cut)"/>
+  <path d="M3.4 6A2.6 2.6 0 0 1 6 3.4L11.44 3.4A2.8 2.8 0 0 1 13.42 4.22L20.22 11.02A2.8 2.8 0 0 1 20.22 14.98L14.98 20.22A2.8 2.8 0 0 1 11.02 20.22L4.22 13.42A2.8 2.8 0 0 1 3.4 11.44z" fill="currentColor" mask="url(#cut)"/>
 </svg>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M7.5 3h6L19 8.5v10a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 18.5v-13A2.5 2.5 0 0 1 7.5 3z"/>
-  <path d="M13.5 3v5.5H19"/>
-  <rect x="7.5" y="4" width="2" height="2" rx="0.4" fill="currentColor" stroke="none"/>
-  <rect x="9.5" y="6" width="2" height="2" rx="0.4" fill="currentColor" stroke="none"/>
-  <rect x="7.5" y="8" width="2" height="2" rx="0.4" fill="currentColor" stroke="none"/>
-  <rect x="9.5" y="10" width="2" height="2" rx="0.4" fill="currentColor" stroke="none"/>
-  <rect x="7.5" y="12.5" width="4" height="5" rx="1.25" fill="currentColor" stroke="none"/>
+  <path d="M8 3.250h5.400a2 2 0 0 1 1.420 0.590l4.090 4.090A2 2 0 0 1 19.500 9.350V17.250a3.500 3.500 0 0 1-3.500 3.500H8a3.500 3.500 0 0 1-3.500-3.500V6.750A3.500 3.500 0 0 1 8 3.250z"/>
+  <path d="M12.250 3.500V8a2.500 2.500 0 0 0 2.500 2.500H19.250"/>
+  <rect x="6.75" y="4" width="2" height="2" rx="0.4" fill="currentColor" stroke="none"/>
+  <rect x="8.75" y="6" width="2" height="2" rx="0.4" fill="currentColor" stroke="none"/>
+  <rect x="6.75" y="8" width="2" height="2" rx="0.4" fill="currentColor" stroke="none"/>
+  <rect x="8.75" y="10" width="2" height="2" rx="0.4" fill="currentColor" stroke="none"/>
+  <rect x="6.75" y="12.5" width="4" height="5" rx="1.25" fill="currentColor" stroke="none"/>
 </svg>

@@ -4,6 +4,6 @@
     <circle cx="18" cy="18" r="6.5" fill="#000" stroke="none"/>
   </mask>
   <circle cx="12" cy="12" r="9" mask="url(#cut)"/>
-  <path d="M12 7v5l3.5 2" mask="url(#cut)"/>
-  <path d="M13.25 18a4.75 4.75 0 0 0 9.5 0a4.75 4.75 0 0 0-9.5 0zM17 15.75a1 1 0 0 1 2 0v2.25a1 1 0 0 1-2 0zM17.05 20.4a.95.95 0 0 1 1.9 0a.95.95 0 0 1-1.9 0z" fill="currentColor" stroke="none"/>
+  <path d="M12 7.500v4.750l3 1.750" mask="url(#cut)"/>
+  <path d="M13.25 18a4.75 4.75 0 0 0 9.5 0a4.75 4.75 0 0 0-9.5 0zM17 15.75a1 1 0 0 1 2 0v2.25a1 1 0 0 1-2 0zM17.05 20.4a.95.95 0 0 1 1.9 0a.95.95 0 0 1-1.9 0z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
 </svg>
