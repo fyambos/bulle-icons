@@ -2,13 +2,13 @@
   <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
     <rect width="24" height="24" fill="#fff" stroke="none"/>
     <rect x="0" y="9" width="24" height="2" fill="#000" stroke="none"/>
-    <circle cx="8.5" cy="13.75" r="1.1" fill="#000" stroke="none"/>
-    <circle cx="12" cy="13.75" r="1.1" fill="#000" stroke="none"/>
-    <circle cx="15.5" cy="13.75" r="1.1" fill="#000" stroke="none"/>
-    <circle cx="8.5" cy="17" r="1.1" fill="#000" stroke="none"/>
-    <circle cx="12" cy="17" r="1.1" fill="#000" stroke="none"/>
+    <circle cx="8" cy="13.6" r="1.25" fill="#000" stroke="none"/>
+    <circle cx="12" cy="13.6" r="1.25" fill="#000" stroke="none"/>
+    <circle cx="16" cy="13.6" r="1.25" fill="#000" stroke="none"/>
+    <circle cx="8" cy="17" r="1.25" fill="#000" stroke="none"/>
+    <circle cx="12" cy="17" r="1.25" fill="#000" stroke="none"/>
   </mask>
-  <rect x="4" y="5" width="16" height="15" rx="3" fill="currentColor" mask="url(#cut)"/>
-  <path d="M8 3v4"/>
-  <path d="M16 3v4"/>
+  <rect x="3.25" y="5" width="17.5" height="15.5" rx="4" fill="currentColor" mask="url(#cut)"/>
+  <path d="M8 3.250v3.500"/>
+  <path d="M16 3.250v3.500"/>
 </svg>
