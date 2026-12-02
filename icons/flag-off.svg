@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
     <rect width="24" height="24" fill="#fff" stroke="none"/>
-    <path d="M5.41 2.59l16 16" stroke="#000"/>
+    <path d="M5.410 2.590l16 16" stroke="#000"/>
   </mask>
-  <path d="M5 21V4.5" mask="url(#cut)"/>
-  <path d="M5 4.5c2.4-1.4 4.6-1.2 7 0s4.6 1.4 7.5 0v9c-2.9 1.4-5.1 1.2-7.5 0s-4.6-1.4-7 0" mask="url(#cut)"/>
+  <path d="M4.500 21V5" mask="url(#cut)"/>
+  <path d="M4.500 5c2.500-1.600 5-1.400 7.500-0.100 2.200 1.150 4.400 1.350 6.500 0.650A1.500 1.500 0 0 1 20.500 6.970V13.200a2 2 0 0 1-1.350 1.900C16.900 15.850 14.500 15.700 12 14.400c-2.500-1.300-5-1.500-7.500 0.100" mask="url(#cut)"/>
   <path d="M4 4l16 16"/>
 </svg>
