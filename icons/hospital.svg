@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="4" y="4" width="16" height="16" rx="3"/>
-  <path d="M9 7.5v9"/>
-  <path d="M15 7.5v9"/>
-  <path d="M9 12h6"/>
+  <path d="M7 11H2.5v9.5h19V11H17"/>
+  <path d="M7 20.5V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15.5"/>
+  <path d="M11.05 5.85A0.35 0.35 0 0 1 11.4 5.5L12.6 5.5A0.35 0.35 0 0 1 12.95 5.85L12.95 6.95A0.35 0.35 0 0 0 13.3 7.3L14.4 7.3A0.35 0.35 0 0 1 14.75 7.65L14.75 8.85A0.35 0.35 0 0 1 14.4 9.2L13.3 9.2A0.35 0.35 0 0 0 12.95 9.55L12.95 10.65A0.35 0.35 0 0 1 12.6 11L11.4 11A0.35 0.35 0 0 1 11.05 10.65L11.05 9.55A0.35 0.35 0 0 0 10.7 9.2L9.6 9.2A0.35 0.35 0 0 1 9.25 8.85L9.25 7.65A0.35 0.35 0 0 1 9.6 7.3L10.7 7.3A0.35 0.35 0 0 0 11.05 6.95z" fill="currentColor" stroke="none"/>
+  <path d="M10.75 20v-2.75a1.25 1.25 0 0 1 2.5 0v2.75z" fill="currentColor" stroke="none"/>
+  <rect x="4" y="14.5" width="1.5" height="2.5" rx="0.5" fill="currentColor" stroke="none"/>
+  <rect x="18.5" y="14.5" width="1.5" height="2.5" rx="0.5" fill="currentColor" stroke="none"/>
 </svg>
