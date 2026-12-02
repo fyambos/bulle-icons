@@ -832,6 +832,7 @@
   "vest": { "category": "objects", "keywords": ["safety vest", "high visibility", "jacket", "clothing"] },
   "vial": { "category": "objects", "keywords": ["empty flask", "bottle", "alchemy", "potion"] },
   "video": { "category": "communication", "keywords": ["camera", "call", "record", "film", "webcam"] },
+  "video-game": { "category": "objects", "keywords": ["video games", "game", "gaming", "controller", "console", "play"] },
   "video-off": { "category": "media", "keywords": ["camera off", "no video", "call", "disabled"] },
   "video-playlist": { "category": "media", "keywords": ["queue", "videos", "up next", "watch", "list"] },
   "video-plus": { "category": "media", "keywords": ["new video", "add video", "record", "upload"] },
