@@ -812,5 +812,17 @@
   "x": { "category": "interface", "keywords": ["close", "cancel", "dismiss", "clear"] },
   "x-circle": { "category": "interface", "keywords": ["close", "cancel", "clear", "error"] },
   "yoga": { "category": "people", "keywords": ["pose", "stretch", "fitness", "balance"] },
+  "zodiac-aquarius": { "category": "nature", "keywords": ["aquarius", "astrology", "horoscope", "star sign", "water bearer"] },
+  "zodiac-aries": { "category": "nature", "keywords": ["aries", "astrology", "horoscope", "star sign", "ram"] },
+  "zodiac-cancer": { "category": "nature", "keywords": ["cancer", "astrology", "horoscope", "star sign", "crab"] },
+  "zodiac-capricorn": { "category": "nature", "keywords": ["capricorn", "astrology", "horoscope", "star sign", "goat"] },
+  "zodiac-gemini": { "category": "nature", "keywords": ["gemini", "astrology", "horoscope", "star sign", "twins"] },
+  "zodiac-leo": { "category": "nature", "keywords": ["leo", "astrology", "horoscope", "star sign", "lion"] },
+  "zodiac-libra": { "category": "nature", "keywords": ["libra", "astrology", "horoscope", "star sign", "scales"] },
+  "zodiac-pisces": { "category": "nature", "keywords": ["pisces", "astrology", "horoscope", "star sign", "fish"] },
+  "zodiac-sagittarius": { "category": "nature", "keywords": ["sagittarius", "astrology", "horoscope", "star sign", "archer"] },
+  "zodiac-scorpio": { "category": "nature", "keywords": ["scorpio", "astrology", "horoscope", "star sign", "scorpion"] },
+  "zodiac-taurus": { "category": "nature", "keywords": ["taurus", "astrology", "horoscope", "star sign", "bull"] },
+  "zodiac-virgo": { "category": "nature", "keywords": ["virgo", "astrology", "horoscope", "star sign", "maiden"] },
   "zzz": { "category": "communication", "keywords": ["sleep", "asleep", "snooze", "idle"] }
 }
