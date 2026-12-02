@@ -3,6 +3,6 @@
     <rect width="24" height="24" fill="#fff" stroke="none"/>
     <path d="M5.41 2.59l16 16" stroke="#000"/>
   </mask>
-  <path d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16l-6-4.5L6 21z" mask="url(#cut)"/>
+  <path d="M18.2 18.6L12 15.75 5 20.5v-15a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10.68" mask="url(#cut)"/>
   <path d="M4 4l16 16"/>
 </svg>
