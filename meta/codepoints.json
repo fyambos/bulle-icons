@@ -1050,5 +1050,9 @@
   "play-circle-outline": 60697,
   "play-portrait-outline": 60698,
   "play-smartphone-outline": 60699,
-  "play-squares-outline": 60700
+  "play-squares-outline": 60700,
+  "arrows-repeat-round": 60701,
+  "arrows-repeat-round-horizontal": 60702,
+  "arrows-repeat-horizontal": 60703,
+  "arrows-repeat-level-horizontal": 60704
 }
