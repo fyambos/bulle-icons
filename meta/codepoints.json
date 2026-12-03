@@ -1138,5 +1138,8 @@
   "train-front": 60785,
   "treasure-map": 60786,
   "face-dizzy": 60787,
-  "graduate-fill": 60788
+  "graduate-fill": 60788,
+  "farmland": 60789,
+  "mountain-lake": 60790,
+  "underwater-dome": 60791
 }
