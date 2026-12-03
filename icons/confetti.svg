@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M4.5 3.9h0a1.5 1.5 0 0 1 2.05 0.55l1.5 2.6a1.5 1.5 0 0 1-0.55 2.05h0a1.5 1.5 0 0 1-2.05-0.55l-1.5-2.6a1.5 1.5 0 0 1 0.55-2.05z" fill="currentColor" stroke="none"/>
-  <path d="M19.22 14.04h0a1.5 1.5 0 0 1 0.37 2.09l-1.72 2.46a1.5 1.5 0 0 1-2.09 0.37h0a1.5 1.5 0 0 1-0.37-2.09l1.72-2.46a1.5 1.5 0 0 1 2.09-0.37z" fill="currentColor" stroke="none"/>
-  <path d="M15 3.5c1.5.5 1.5 2 .75 3s-.75 2.5.75 3"/>
-  <path d="M6.5 14c.5 1.5 2 1.5 3 .75s2.5-.75 3 .75"/>
-  <circle cx="12" cy="9" r="1.4" fill="currentColor" stroke="none"/>
-  <circle cx="19.5" cy="8" r="1.4" fill="currentColor" stroke="none"/>
-  <circle cx="7.5" cy="20" r="1.4" fill="currentColor" stroke="none"/>
+  <path d="M3.52 2.76l0.01-0.01a1.86 1.86 0 0 1 2.55 0.68l1.89 3.26a1.86 1.86 0 0 1-0.69 2.55l-0.01 0.01a1.86 1.86 0 0 1-2.55-0.68l-1.89-3.26a1.86 1.86 0 0 1 0.69-2.55z" fill="currentColor" stroke="none"/>
+  <path d="M20.04 14.52l0.02 0.01a1.86 1.86 0 0 1 0.46 2.6l-2.17 3.09a1.86 1.86 0 0 1-2.59 0.46l-0.02-0.01a1.86 1.86 0 0 1-0.46-2.6l2.17-3.09a1.86 1.86 0 0 1 2.59-0.46z" fill="currentColor" stroke="none"/>
+  <path d="M14.750 3C17.250 4.500 12.750 7 15.250 9.250"/>
+  <path d="M3.750 15.250C5.250 12.750 7.750 17.250 10.250 14.750"/>
+  <circle cx="20.25" cy="8.25" r="1.75" fill="currentColor" stroke="none"/>
+  <circle cx="11" cy="11.25" r="1.75" fill="currentColor" stroke="none"/>
+  <circle cx="9" cy="20.25" r="1.75" fill="currentColor" stroke="none"/>
 </svg>
