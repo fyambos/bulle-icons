@@ -2,12 +2,12 @@
   <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
     <rect width="24" height="24" fill="#fff" stroke="none"/>
     <circle cx="12" cy="13.5" r="4" fill="#000" stroke="none"/>
-    <path d="M6.5 22.5v-2a5.5 4.75 0 0 1 11 0v2z" fill="#000" stroke="none"/>
+    <path d="M6.500 22.700V20.700A5.500 4.900 0 0 1 17.500 20.700V22.700z" fill="#000" stroke="none"/>
   </mask>
-  <circle cx="6.5" cy="6.75" r="2.75"/>
-  <circle cx="17.5" cy="6.75" r="2.75"/>
-  <path d="M2.25 20.5v-4a4.25 4.25 0 0 1 8.5 0v4z" mask="url(#cut)"/>
-  <path d="M13.25 20.5v-4a4.25 4.25 0 0 1 8.5 0v4z" mask="url(#cut)"/>
+  <circle cx="6.8" cy="6" r="2.7"/>
+  <circle cx="17.2" cy="6" r="2.7"/>
+  <path d="M3 20.700V16.200A4 4.200 0 0 1 11 16.200V20.700z" mask="url(#cut)"/>
+  <path d="M13 20.700V16.200A4 4.200 0 0 1 21 16.200V20.700z" mask="url(#cut)"/>
   <circle cx="12" cy="13.5" r="2"/>
-  <path d="M8.5 20.5a3.5 2.75 0 0 1 7 0z"/>
+  <path d="M8.5 20.7A3.5 2.9 0 0 1 15.5 20.7z"/>
 </svg>
