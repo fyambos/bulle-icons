@@ -230,6 +230,7 @@
   "collapse": { "category": "arrows", "keywords": ["minimize", "shrink", "reduce"] },
   "colleagues": { "category": "people", "keywords": ["coworkers", "work", "office", "tie", "business"] },
   "collision": { "category": "objects", "keywords": ["boom", "hit", "crash", "blast", "explosion"] },
+  "colosseum": { "category": "places", "keywords": ["arena", "rome", "gladiator", "ancient"] },
   "columns": { "category": "interface", "keywords": ["layout", "board", "kanban"] },
   "comb": { "category": "objects", "keywords": ["hair", "style", "grooming", "beauty"] },
   "comb-handle": { "category": "objects", "keywords": ["hair", "hairdresser", "barber", "beauty"] },
