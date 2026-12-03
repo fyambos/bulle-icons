@@ -1081,5 +1081,8 @@
   "card-suits": 60728,
   "light-stick-tilted": 60729,
   "theater-mask": 60730,
-  "theater-masks": 60731
+  "theater-masks": 60731,
+  "eye-open": 60732,
+  "eye-open-fill": 60733,
+  "eye-open-off": 60734
 }

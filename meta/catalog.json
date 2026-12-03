@@ -315,6 +315,8 @@
   "eye-closed": { "category": "interface", "keywords": ["hidden", "sleep", "hide", "private", "blind"] },
   "eye-exclamation": { "category": "interface", "keywords": ["sensitive", "warning", "content", "spoiler", "alert", "nsfw", "mature", "content warning"] },
   "eye-off": { "category": "security", "keywords": ["hide", "hidden", "invisible", "private"] },
+  "eye-open": { "category": "interface", "keywords": ["view", "views", "seen", "look", "watching", "visible"] },
+  "eye-open-off": { "category": "interface", "keywords": ["hide", "hidden", "unseen", "invisible", "private"] },
   "eyedropper": { "category": "objects", "keywords": ["color picker", "pipette", "sample", "pick color"] },
   "eyedropper-full": { "category": "objects", "keywords": ["color", "pipette", "dropper", "liquid"] },
   "face-angry": { "category": "people", "keywords": ["mad", "emotion", "mood", "upset"] },
