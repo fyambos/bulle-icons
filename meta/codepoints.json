@@ -1100,5 +1100,11 @@
   "syringe-drop": 60747,
   "pill-open": 60748,
   "collision": 60749,
-  "crossbones": 60750
+  "crossbones": 60750,
+  "black-hole-disk": 60751,
+  "galaxy": 60752,
+  "halo-ring": 60753,
+  "meteor": 60754,
+  "solar-system": 60755,
+  "tornado-curved": 60756
 }
