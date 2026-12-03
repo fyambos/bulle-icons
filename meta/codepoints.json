@@ -1106,5 +1106,11 @@
   "halo-ring": 60753,
   "meteor": 60754,
   "solar-system": 60755,
-  "tornado-curved": 60756
+  "tornado-curved": 60756,
+  "feather-fill": 60757,
+  "snow-mountain": 60758,
+  "sprout": 60759,
+  "tree-round": 60760,
+  "vine-curl": 60761,
+  "waterfall-cliff": 60762
 }
