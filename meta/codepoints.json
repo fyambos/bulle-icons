@@ -1132,5 +1132,9 @@
   "mage-tower": 60779,
   "pagoda": 60780,
   "prison-cell": 60781,
-  "temple-ruins": 60782
+  "temple-ruins": 60782,
+  "pin-area": 60783,
+  "space-station-ring": 60784,
+  "train-front": 60785,
+  "treasure-map": 60786
 }
