@@ -1084,5 +1084,12 @@
   "theater-masks": 60731,
   "eye-open": 60732,
   "eye-open-fill": 60733,
-  "eye-open-off": 60734
+  "eye-open-off": 60734,
+  "coffin-open": 60735,
+  "lasso": 60736,
+  "maze-round": 60737,
+  "poison-skull": 60738,
+  "scale-tilted": 60739,
+  "torch-thin": 60740,
+  "treasure-chest-open": 60741
 }
