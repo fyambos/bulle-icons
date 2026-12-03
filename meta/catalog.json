@@ -818,6 +818,8 @@
   "text": { "category": "text", "keywords": ["font", "type", "letters", "typography"] },
   "text-size": { "category": "text", "keywords": ["font size", "bigger", "smaller", "typography"] },
   "theater": { "category": "objects", "keywords": ["stage", "curtain", "drama", "play"] },
+  "theater-mask": { "category": "objects", "keywords": ["comedy", "drama", "laugh", "actor"] },
+  "theater-masks": { "category": "objects", "keywords": ["comedy", "tragedy", "drama", "actor"] },
   "thermometer": { "category": "nature", "keywords": ["temperature", "weather", "heat", "fever", "degrees"] },
   "thumbs-down": { "category": "people", "keywords": ["dislike", "disapprove", "disagree", "vote"], "from": "thumbs-up", "flip": "y" },
   "thumbs-up": { "category": "people", "keywords": ["like", "approve", "agree", "vote"] },
