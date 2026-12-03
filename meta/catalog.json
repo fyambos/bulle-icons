@@ -842,7 +842,7 @@
   "unicorn": { "category": "nature", "keywords": ["fantasy", "magic", "horn", "fairy tale", "animal"] },
   "upload": { "category": "arrows", "keywords": ["export", "send", "share"] },
   "vault": { "category": "security", "keywords": ["safe", "locker", "secure", "storage"] },
-  "vest": { "category": "objects", "keywords": ["safety vest", "high visibility", "jacket", "clothing"] },
+  "vest": { "category": "objects", "keywords": ["body armor", "bulletproof", "protection", "clothing"] },
   "vial": { "category": "objects", "keywords": ["empty flask", "bottle", "alchemy", "potion"] },
   "video": { "category": "communication", "keywords": ["camera", "call", "record", "film", "webcam"] },
   "video-game": { "category": "objects", "keywords": ["video games", "game", "gaming", "controller", "console", "play"] },
