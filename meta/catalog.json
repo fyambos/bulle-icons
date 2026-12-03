@@ -413,6 +413,7 @@
   "gender-nonbinary": { "category": "people", "keywords": ["nonbinary", "non binary", "enby", "gender"] },
   "gender-trans": { "category": "people", "keywords": ["transgender", "trans", "gender"] },
   "ghost": { "category": "nature", "keywords": ["halloween", "spooky", "spirit", "boo", "horror"] },
+  "ghost-arms": { "category": "nature", "keywords": ["halloween", "spooky", "spirit", "boo", "haunt"] },
   "giant-tree": { "category": "places", "keywords": ["world tree", "elf", "treehouse", "fantasy"] },
   "gif": { "category": "media", "keywords": ["animation", "animated image", "reaction", "loop", "sticker"] },
   "gift": { "category": "objects", "keywords": ["present", "reward", "surprise", "bonus"] },
