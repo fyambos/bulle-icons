@@ -4,11 +4,11 @@
     <circle cx="6.25" cy="18.75" r="4" fill="#000" stroke="none"/>
     <circle cx="17.75" cy="18.75" r="4" fill="#000" stroke="none"/>
   </mask>
-  <ellipse cx="12" cy="11" rx="7.5" ry="6" mask="url(#cut)"/>
-  <ellipse cx="12" cy="11" rx="3" ry="6"/>
-  <path d="M12 5V3.5"/>
-  <path d="M12 2.75c.75-.25 1.5-.25 2.25.25"/>
-  <path d="M9 18.75h6"/>
+  <ellipse cx="12" cy="11.3" rx="7.7" ry="6" mask="url(#cut)"/>
+  <ellipse cx="12" cy="11.3" rx="3" ry="6"/>
+  <path d="M12 5.300V4"/>
+  <path d="M12 3.250C12.750 3 13.500 3 14.250 3.400"/>
+  <path d="M9 18.750H15"/>
   <circle cx="6.25" cy="18.75" r="2.25"/>
   <circle cx="17.75" cy="18.75" r="2.25"/>
 </svg>

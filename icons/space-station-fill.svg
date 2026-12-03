@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
     <rect width="24" height="24" fill="#fff" stroke="none"/>
-    <path d="M0 11.25h4.5a.75.75 0 0 1 0 1.5H0z" fill="#000" stroke="none"/>
-    <path d="M24 11.25h-4.5a.75.75 0 0 0 0 1.5H24z" fill="#000" stroke="none"/>
+    <path d="M0 11.250H5A0.750 0.750 0 0 1 5 12.750H0z" fill="#000" stroke="none"/>
+    <path d="M24 11.250H19A0.750 0.750 0 0 0 19 12.750H24z" fill="#000" stroke="none"/>
   </mask>
-  <rect x="2" y="6.5" width="4.25" height="11" rx="1.25" fill="currentColor" mask="url(#cut)"/>
-  <rect x="17.75" y="6.5" width="4.25" height="11" rx="1.25" fill="currentColor" mask="url(#cut)"/>
+  <rect x="3" y="6.5" width="3.8" height="11" rx="1.25" fill="currentColor" mask="url(#cut)"/>
+  <rect x="17.2" y="6.5" width="3.8" height="11" rx="1.25" fill="currentColor" mask="url(#cut)"/>
   <rect x="10" y="7" width="4" height="10" rx="2" fill="currentColor"/>
-  <path d="M6.25 12H10"/>
-  <path d="M14 12h3.75"/>
+  <path d="M6.800 12H10"/>
+  <path d="M14 12H17.200"/>
   <path d="M12 7V3"/>
-  <path d="M12 17v4"/>
+  <path d="M12 17V21"/>
 </svg>
