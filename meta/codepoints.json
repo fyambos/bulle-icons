@@ -1093,5 +1093,9 @@
   "torch-thin": 60740,
   "treasure-chest-open": 60741,
   "banner-point": 60742,
-  "lantern-fill": 60743
+  "lantern-fill": 60743,
+  "satellite-dish": 60744,
+  "starfighter": 60745,
+  "voodoo-doll": 60746,
+  "syringe-drop": 60747
 }
