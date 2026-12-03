@@ -63,6 +63,7 @@
   "banknote": { "category": "commerce", "keywords": ["money", "cash", "bill", "payment"] },
   "banner": { "category": "objects", "keywords": ["standard", "flag", "command", "army"] },
   "banner-crown": { "category": "objects", "keywords": ["guild", "faction", "kingdom", "royal", "house"] },
+  "banner-point": { "category": "objects", "keywords": ["standard", "flag", "guild", "heraldry", "castle"] },
   "barcode": { "category": "commerce", "keywords": ["product", "price", "code", "shop"] },
   "barcode-scan": { "category": "commerce", "keywords": ["scan", "product", "checkout", "code"] },
   "barrel": { "category": "objects", "keywords": ["cask", "keg", "wine", "storage"] },

@@ -1091,5 +1091,7 @@
   "poison-skull": 60738,
   "scale-tilted": 60739,
   "torch-thin": 60740,
-  "treasure-chest-open": 60741
+  "treasure-chest-open": 60741,
+  "banner-point": 60742,
+  "lantern-fill": 60743
 }
