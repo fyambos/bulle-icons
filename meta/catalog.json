@@ -303,6 +303,7 @@
   "ear": { "category": "objects", "keywords": ["listen", "hear", "sound", "audio"] },
   "earring": { "category": "objects", "keywords": ["jewelry", "accessory", "fashion", "jewellery"] },
   "earth": { "category": "places", "keywords": ["world", "planet", "global", "public"] },
+  "earth-land": { "category": "places", "keywords": ["world", "planet", "continents", "global"] },
   "easel": { "category": "objects", "keywords": ["portrait", "painting", "canvas", "artist", "artwork"] },
   "egg": { "category": "objects", "keywords": ["food", "breakfast", "easter", "cooking"] },
   "eject": { "category": "media", "keywords": ["eject", "disc", "remove", "unmount", "drive"] },
