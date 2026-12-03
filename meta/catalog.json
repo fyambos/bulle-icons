@@ -275,6 +275,7 @@
   "dice": { "category": "objects", "keywords": ["random", "game", "chance", "roll", "cube", "board game"] },
   "dice-flat": { "category": "objects", "keywords": ["random", "game", "chance", "roll"] },
   "disco-ball": { "category": "objects", "keywords": ["nightclub", "dance", "party", "music"] },
+  "disco-ball-outline": { "category": "objects", "keywords": ["nightclub", "dance", "party", "music"] },
   "dna": { "category": "nature", "keywords": ["genetics", "biology", "science", "helix", "gene"] },
   "dodge": { "category": "people", "keywords": ["evade", "avoid", "agility", "dash"] },
   "dog": { "category": "nature", "keywords": ["pet", "animal", "puppy", "woof"] },
