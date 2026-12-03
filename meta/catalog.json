@@ -200,7 +200,7 @@
   "church": { "category": "places", "keywords": ["chapel", "religion", "worship", "cathedral"] },
   "circle": { "category": "interface", "keywords": ["radio off", "shape", "round", "empty"] },
   "circle-dot": { "category": "interface", "keywords": ["radio on", "selected", "record"] },
-  "circuit": { "category": "objects", "keywords": ["resistor", "electronics", "component", "electric"] },
+  "circuit": { "category": "objects", "keywords": ["circuit board", "electronics", "hardware", "electric"] },
   "clear-format": { "category": "text", "keywords": ["remove formatting", "plain text", "reset style"] },
   "clef": { "category": "media", "keywords": ["treble clef", "music", "score", "sheet music", "note"] },
   "clipboard": { "category": "files", "keywords": ["paste", "copy", "notes", "board"] },
