@@ -679,6 +679,7 @@
   "rune-circle": { "category": "objects", "keywords": ["rune", "arcane", "spell", "magic"] },
   "santa-hat": { "category": "objects", "keywords": ["christmas", "holiday", "xmas", "festive", "winter"] },
   "satellite": { "category": "objects", "keywords": ["space", "orbit", "signal", "communication"] },
+  "save": { "category": "arrows", "keywords": ["download", "keep", "export", "box"] },
   "scale": { "category": "objects", "keywords": ["justice", "balance", "law", "compare", "fair"] },
   "scan": { "category": "interface", "keywords": ["scanner", "capture", "read", "document"] },
   "school": { "category": "places", "keywords": ["class", "education", "academy", "college"] },
