@@ -350,6 +350,7 @@
   "face-tongue": { "category": "people", "keywords": ["silly", "playful", "emotion", "mood"] },
   "face-wink": { "category": "people", "keywords": ["joke", "emotion", "mood", "playful"] },
   "factory": { "category": "places", "keywords": ["industry", "plant", "smoke", "manufacture"] },
+  "fairy-wand": { "category": "interface", "keywords": ["magic", "star", "wish", "princess"] },
   "fairy-wings": { "category": "objects", "keywords": ["fairy", "pixie", "magic", "fantasy", "sparkle"] },
   "family": { "category": "people", "keywords": ["parents", "child", "household", "relatives"] },
   "fangs": { "category": "people", "keywords": ["vampire", "bite", "teeth", "halloween", "horror"] },
