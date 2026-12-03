@@ -354,6 +354,7 @@
   "files": { "category": "files", "keywords": ["documents", "pages", "several files", "papers"] },
   "film": { "category": "media", "keywords": ["movie", "video", "cinema", "reel"] },
   "fingerprint": { "category": "security", "keywords": ["biometric", "identity", "unlock", "auth"] },
+  "firework-rocket": { "category": "objects", "keywords": ["celebration", "new year", "festival", "launch"] },
   "fireworks": { "category": "objects", "keywords": ["celebration", "new year", "festival", "party"] },
   "first-aid": { "category": "objects", "keywords": ["medical kit", "emergency", "health", "care"] },
   "fish": { "category": "nature", "keywords": ["animal", "sea", "ocean", "food", "aquarium"] },
