@@ -586,6 +586,7 @@
   "octagon-exclamation": { "category": "security", "keywords": ["stop", "warning", "error", "danger", "alert"] },
   "octopus": { "category": "nature", "keywords": ["tentacles", "sea", "ocean", "animal"] },
   "octopus-body": { "category": "nature", "keywords": ["tentacles", "sea", "ocean", "animal"] },
+  "ooc": { "category": "text", "keywords": ["out of character", "roleplay", "aside", "note"] },
   "orbit": { "category": "nature", "keywords": ["planet", "space", "moon", "rotation", "system"] },
   "ore": { "category": "nature", "keywords": ["mineral", "mining", "crystal", "resource"] },
   "owl": { "category": "nature", "keywords": ["wisdom", "bird", "night", "knowledge"] },
