@@ -427,6 +427,7 @@
   "glass-wave": { "category": "objects", "keywords": ["water", "drink", "tumbler", "beverage"] },
   "glasses": { "category": "objects", "keywords": ["read", "vision", "look", "nerd"] },
   "globe": { "category": "places", "keywords": ["web", "world", "internet", "language", "public"] },
+  "glowing-staff": { "category": "objects", "keywords": ["magic", "wizard", "light", "spell"] },
   "goat": { "category": "nature", "keywords": ["animal", "horns", "farm", "beard", "capricorn"] },
   "golem": { "category": "nature", "keywords": ["stone", "statue", "monster", "fantasy", "guardian"] },
   "graduate": { "category": "people", "keywords": ["mentor", "teacher", "student", "professor", "diploma"] },
