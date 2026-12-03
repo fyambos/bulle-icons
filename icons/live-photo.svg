@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="12" cy="12" r="2"/>
-  <circle cx="12" cy="12" r="5.5"/>
-  <circle cx="21.5" cy="12" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="20.78" cy="15.64" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="18.72" cy="18.72" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="15.64" cy="20.78" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="12" cy="21.5" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="8.36" cy="20.78" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="5.28" cy="18.72" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="3.22" cy="15.64" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="2.5" cy="12" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="3.22" cy="8.36" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="5.28" cy="5.28" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="8.36" cy="3.22" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="12" cy="2.5" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="15.64" cy="3.22" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="18.72" cy="5.28" r="0.85" fill="currentColor" stroke="none"/>
-  <circle cx="20.78" cy="8.36" r="0.85" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="2.9" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="15.48" cy="3.59" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="18.43" cy="5.57" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="20.41" cy="8.52" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="21.1" cy="12" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="20.41" cy="15.48" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="18.43" cy="18.43" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="15.48" cy="20.41" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="21.1" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="8.52" cy="20.41" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="5.57" cy="18.43" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="3.59" cy="15.48" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="2.9" cy="12" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="3.59" cy="8.52" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="5.57" cy="5.57" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="8.52" cy="3.59" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="12" r="5.25"/>
+  <circle cx="12" cy="12" r="1.9"/>
 </svg>

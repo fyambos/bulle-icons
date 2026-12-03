@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M4.5 2.5v1"/>
-  <path d="M4.5 7.5v2.5"/>
-  <path d="M4.5 14v2.5"/>
-  <path d="M4.5 20.5v1"/>
-  <circle cx="4.5" cy="5.5" r="2"/>
-  <circle cx="4.5" cy="12" r="2"/>
-  <circle cx="4.5" cy="18.5" r="2"/>
-  <path d="M12 3.75H17.5a1 1 0 0 1 1 1v1.5a1 1 0 0 1-1 1H12L10 5.5z"/>
-  <path d="M12 10.25H20a1 1 0 0 1 1 1v1.5a1 1 0 0 1-1 1H12L10 12z"/>
-  <path d="M12 16.75H14.5a1 1 0 0 1 1 1v1.5a1 1 0 0 1-1 1H12L10 18.5z"/>
+  <path d="M5 3v.250"/>
+  <path d="M5 7.250V10"/>
+  <path d="M5 14v2.750"/>
+  <path d="M5 20.750V21"/>
+  <circle cx="5" cy="5.25" r="2"/>
+  <circle cx="5" cy="12" r="2"/>
+  <circle cx="5" cy="18.75" r="2"/>
+  <path d="M12.250 3.5H18a1 1 0 0 1 1 1v1.500a1 1 0 0 1-1 1H12.250L10.500 5.25z"/>
+  <path d="M12.250 10.25H20a1 1 0 0 1 1 1v1.500a1 1 0 0 1-1 1H12.250L10.500 12z"/>
+  <path d="M12.250 17H15.5a1 1 0 0 1 1 1v1.500a1 1 0 0 1-1 1H12.250L10.500 18.75z"/>
 </svg>
