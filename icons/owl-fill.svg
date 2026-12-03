@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="#fff" stroke="none"/>
+    <circle cx="7.9" cy="12" r="3.5" fill="#000" stroke="none"/>
+    <circle cx="16.1" cy="12" r="3.5" fill="#000" stroke="none"/>
+    <path d="M10.69 15.79A0.5 0.5 0 0 1 11.15 15.1L12.85 15.1A0.5 0.5 0 0 1 13.31 15.79L12.46 17.81A0.5 0.5 0 0 1 11.54 17.81z" fill="#000" stroke="none"/>
+  </mask>
+  <path d="M12 7.800C9.500 5.700 6 5.800 3.200 3.500C3.500 5.800 3.600 7.500 3.500 9.300C3.200 10.300 3 11.500 3 12.500C3 17 7 20.500 12 20.500S21 17 21 12.500C21 11.500 20.800 10.300 20.500 9.300C20.400 7.500 20.500 5.800 20.800 3.500C18 5.800 14.500 5.700 12 7.800z" fill="currentColor" mask="url(#cut)"/>
+  <circle cx="7.9" cy="12" r="1.9" fill="currentColor" stroke="none"/>
+  <circle cx="16.1" cy="12" r="1.9" fill="currentColor" stroke="none"/>
+</svg>
