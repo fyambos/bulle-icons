@@ -8,5 +8,5 @@
   <path d="M9.600 18L7.600 18.900L7 21"/>
   <path d="M14.4 18L16.4 18.9 17 21"/>
   <path d="M8.800 14.600A3.200 4.300 0 0 1 15.200 14.600A3.200 4.300 0 0 1 8.800 14.600z" fill="currentColor"/>
-  <circle cx="12" cy="7.8" r="3.1" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="7.4" r="3.4" fill="currentColor" stroke="none"/>
 </svg>
