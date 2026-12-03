@@ -277,7 +277,7 @@
   "dashboard": { "category": "interface", "keywords": ["layout", "overview", "home", "panels"] },
   "database": { "category": "files", "keywords": ["data", "storage", "server", "sql"] },
   "demon-wings": { "category": "objects", "keywords": ["demon", "devil", "bat wings", "hell", "fallen angel"] },
-  "desert": { "category": "nature", "keywords": ["dune", "sand", "cactus", "dry"] },
+  "desert": { "category": "nature", "keywords": ["dune", "dunes", "sand", "sahara", "dry"] },
   "dice": { "category": "objects", "keywords": ["random", "game", "chance", "roll", "cube", "board game"] },
   "dice-flat": { "category": "objects", "keywords": ["random", "game", "chance", "roll"] },
   "disco-ball": { "category": "objects", "keywords": ["nightclub", "dance", "party", "music"] },

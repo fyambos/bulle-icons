@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M4 12A8 8.200 0 0 1 20 12A8 7.400 0 0 1 4 12zM6.600 12A5.400 5.200 0 0 0 17.400 12A5.400 5.400 0 0 0 6.600 12z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
-  <path d="M2.500 12.5C6 12.1 8 11.7 12 11.7S18 12.1 21.500 12.5A0.500 0.500 0 0 1 21.500 13.5C18 13.9 16 14.3 12 14.3S6 13.9 2.500 13.5A0.500 0.500 0 0 1 2.500 12.5z" fill="currentColor" stroke="none"/>
+  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="#fff" stroke="none"/>
+    <path d="M-2.64 19.29L26.6 6.27 27.49 8.28-1.74 21.3z" fill="#000" stroke="none"/>
+  </mask>
+  <path d="M1.93 17.26L2.19 16.6C3.6 15.64 4.75 15.45 4.42 14.29A7.6 7.6 0 0 1 18.16 8.17C18.8 9.2 19.71 8.46 21.37 8.06L22.03 8.31zM6.89 15.05L17.07 10.52A5.6 5.6 0 1 0 6.89 15.05z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
+  <path d="M5.52 15.66A7.1 7.1 0 0 0 18.44 9.91zM6.89 15.05A5.6 5.6 0 0 0 17.07 10.52z" fill="currentColor" stroke="none" fill-rule="evenodd" mask="url(#cut)"/>
+  <path d="M7.53 14.11A4.6 4.6 0 1 0 15.94 10.36 4.6 4.6 0 1 0 7.53 14.11zM8.27 13.78A3.8 3.8 0 1 0 15.21 10.69 3.8 3.8 0 1 0 8.27 13.78z" fill="currentColor" stroke="none" fill-rule="evenodd" mask="url(#cut)"/>
+  <path d="M2.19 16.6C5.18 14.72 7.92 13.5 11.57 11.87S17.97 9.02 21.37 8.06A0.5 0.5 0 0 1 21.78 8.97C18.78 10.85 16.04 12.07 12.39 13.7S5.99 16.54 2.59 17.51A0.5 0.5 0 0 1 2.19 16.6z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
 </svg>
