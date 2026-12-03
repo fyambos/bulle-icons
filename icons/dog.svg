@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M7.5 9.5a4.5 4.5 0 0 1 9 0v5a4.5 4.5 0 0 1-9 0z"/>
-  <path d="M8 6.5C5 5 2.5 7 2.5 10.5c0 2.5 1 4.25 2.25 5 1.25-.25 2.75-2 2.75-5z" fill="currentColor" stroke="none"/>
-  <path d="M16 6.5c3-1.5 5.5.5 5.5 4 0 2.5-1 4.25-2.25 5-1.25-.25-2.75-2-2.75-5z" fill="currentColor" stroke="none"/>
-  <circle cx="10.25" cy="11" r="1.1" fill="currentColor" stroke="none"/>
-  <circle cx="13.75" cy="11" r="1.1" fill="currentColor" stroke="none"/>
-  <path d="M10.5 14.75A1.5 1.1 0 1 0 13.5 14.75A1.5 1.1 0 1 0 10.5 14.75z" fill="currentColor" stroke="none"/>
-  <path d="M12 15.75v1"/>
+  <path d="M7 9A5 5 0 0 1 17 9V15A5 5 0 0 1 7 15z"/>
+  <path d="M7.500 5.500C4.300 4 2 6.300 2 10.200C2 13.200 3.100 15.500 4.500 16.300C6 15.900 7.500 13.800 7.500 10.500z" fill="currentColor" stroke="none"/>
+  <path d="M16.5 5.5C19.7 4 22 6.3 22 10.2 22 13.2 20.9 15.5 19.5 16.3 18 15.9 16.5 13.8 16.5 10.5z" fill="currentColor" stroke="none"/>
+  <circle cx="10" cy="10.8" r="1.2" fill="currentColor" stroke="none"/>
+  <circle cx="14" cy="10.8" r="1.2" fill="currentColor" stroke="none"/>
+  <ellipse cx="12" cy="14.8" rx="1.6" ry="1.2" fill="currentColor" stroke="none"/>
+  <path d="M12 15.500V17"/>
 </svg>
