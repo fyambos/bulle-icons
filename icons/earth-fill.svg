@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect width="24" height="24" fill="#fff" stroke="none"/>
+    <path d="M8.900 4.900C9.800 6.300 12 6.600 12 7.900C12 9.200 9 8.600 7.900 9.900C7 11 6.900 12 5.700 12C5 12 4.700 11.800 4.250 11.600A7.750 7.750 0 0 1 8.900 4.900z" fill="#000" stroke="#000"/>
+    <path d="M9.300 19.260C9.300 17.900 8 16.900 8 15.600C8 14.400 9.100 13.900 10.300 14.100C12 14.300 13.400 14.800 13.400 15.900C13.400 17.200 12 18 11.900 19.750A7.750 7.750 0 0 1 9.300 19.260z" fill="#000" stroke="#000"/>
+    <path d="M17.400 6.420C16 7 15.500 8 15.500 9.100C15.500 10.500 16.600 11 17.400 11.500C18.300 12.100 17.700 13.600 18.100 15L18.700 15.900A7.750 7.750 0 0 0 17.400 6.420z" fill="#000" stroke="#000"/>
+  </mask>
+  <circle cx="12" cy="12" r="9" fill="currentColor" mask="url(#cut)"/>
+</svg>
