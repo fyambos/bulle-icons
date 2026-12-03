@@ -843,7 +843,7 @@
   "upload": { "category": "arrows", "keywords": ["export", "send", "share"] },
   "vault": { "category": "security", "keywords": ["safe", "locker", "secure", "storage"] },
   "vest": { "category": "objects", "keywords": ["body armor", "bulletproof", "protection", "clothing"] },
-  "vial": { "category": "objects", "keywords": ["empty flask", "bottle", "alchemy", "potion"] },
+  "vial": { "category": "objects", "keywords": ["test tube", "bottle", "alchemy", "laboratory"] },
   "video": { "category": "communication", "keywords": ["camera", "call", "record", "film", "webcam"] },
   "video-game": { "category": "objects", "keywords": ["video games", "game", "gaming", "controller", "console", "play"] },
   "video-off": { "category": "media", "keywords": ["camera off", "no video", "call", "disabled"] },
