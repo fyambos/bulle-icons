@@ -334,6 +334,7 @@
   "face-cool": { "category": "people", "keywords": ["sunglasses", "confident", "emotion", "mood"] },
   "face-cry": { "category": "people", "keywords": ["tears", "sad", "emotion", "mood"] },
   "face-dead": { "category": "people", "keywords": ["dizzy", "knocked out", "emotion", "mood"] },
+  "face-dizzy": { "category": "people", "keywords": ["emoji", "stunned", "spiral", "hypnotized", "sick"] },
   "face-id": { "category": "security", "keywords": ["face scan", "unlock", "biometric", "recognition"] },
   "face-kiss": { "category": "people", "keywords": ["kiss", "love", "affection", "emotion", "mood"] },
   "face-laugh": { "category": "people", "keywords": ["happy", "joy", "emotion", "mood", "lol"] },
