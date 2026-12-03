@@ -619,6 +619,7 @@
   "pig": { "category": "nature", "keywords": ["animal", "farm", "pork", "piglet", "snout"] },
   "piggy-bank": { "category": "commerce", "keywords": ["savings", "save money", "deposit", "budget"] },
   "pill": { "category": "objects", "keywords": ["medicine", "capsule", "drug", "health"] },
+  "pill-open": { "category": "objects", "keywords": ["capsule", "medicine", "powder", "dose", "health"] },
   "pills": { "category": "objects", "keywords": ["medicine", "tablet", "drug", "pharmacy"] },
   "pin": { "category": "interface", "keywords": ["pushpin", "pinned", "stick", "keep", "unpin"] },
   "pin-round": { "category": "interface", "keywords": ["pinned", "needle", "marker", "stick", "unpin"] },
