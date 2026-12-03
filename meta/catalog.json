@@ -816,7 +816,7 @@
   "terminal": { "category": "text", "keywords": ["console", "command line", "shell", "prompt"] },
   "text": { "category": "text", "keywords": ["font", "type", "letters", "typography"] },
   "text-size": { "category": "text", "keywords": ["font size", "bigger", "smaller", "typography"] },
-  "theater": { "category": "objects", "keywords": ["mask", "drama", "comedy", "stage"] },
+  "theater": { "category": "objects", "keywords": ["stage", "curtain", "drama", "play"] },
   "thermometer": { "category": "nature", "keywords": ["temperature", "weather", "heat", "fever", "degrees"] },
   "thumbs-down": { "category": "people", "keywords": ["dislike", "disapprove", "disagree", "vote"], "from": "thumbs-up", "flip": "y" },
   "thumbs-up": { "category": "people", "keywords": ["like", "approve", "agree", "vote"] },
