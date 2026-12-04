@@ -288,7 +288,6 @@
   "disco-ball-outline": { "category": "objects", "keywords": ["nightclub", "dance", "party", "music"] },
   "dna": { "category": "nature", "keywords": ["genetics", "biology", "science", "helix", "gene"] },
   "dodge": { "category": "people", "keywords": ["evade", "avoid", "agility", "dash"] },
-  "dog": { "category": "nature", "keywords": ["pet", "animal", "puppy", "woof"] },
   "dog-outline": { "category": "nature", "keywords": ["pet", "puppy", "animal", "hound"] },
   "door": { "category": "places", "keywords": ["room", "entrance", "exit", "house"] },
   "door-open": { "category": "places", "keywords": ["enter", "entrance", "welcome", "join", "room"] },
