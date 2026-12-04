@@ -120,6 +120,7 @@
   "browser": { "category": "interface", "keywords": ["web", "address bar", "website", "internet"] },
   "brush": { "category": "interface", "keywords": ["paint", "draw", "art", "style"] },
   "bubble": { "category": "communication", "keywords": ["chat", "comment", "message", "reply", "speech"] },
+  "bubble-add": { "category": "communication", "keywords": ["new chat", "new message", "add comment", "plus", "compose"] },
   "bubble-dots": { "category": "communication", "keywords": ["chat", "typing", "comment", "message"] },
   "bubble-exclamation": { "category": "communication", "keywords": ["report", "warning", "message", "flagged", "alert"] },
   "bubble-forward": { "category": "communication", "keywords": ["forward", "share", "message", "send on"] },
