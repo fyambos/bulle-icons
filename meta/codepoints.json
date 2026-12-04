@@ -1153,5 +1153,7 @@
   "play-landscape-fill": 60801,
   "play-landscape-outline": 60802,
   "bubble-add": 60803,
-  "bubble-add-fill": 60804
+  "bubble-add-fill": 60804,
+  "bubble-plus": 60805,
+  "bubble-plus-fill": 60806
 }

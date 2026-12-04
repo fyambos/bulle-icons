@@ -125,6 +125,7 @@
   "bubble-exclamation": { "category": "communication", "keywords": ["report", "warning", "message", "flagged", "alert"] },
   "bubble-forward": { "category": "communication", "keywords": ["forward", "share", "message", "send on"] },
   "bubble-off": { "category": "communication", "keywords": ["comments off", "mute chat", "disabled", "no replies"] },
+  "bubble-plus": { "category": "communication", "keywords": ["new chat", "new message", "add comment", "add", "compose"] },
   "bubble-reply": { "category": "communication", "keywords": ["reply", "answer", "respond", "message", "comment"] },
   "bubble-shield": { "category": "security", "keywords": ["magic shield", "barrier", "protection", "ward"] },
   "bubble-square": { "category": "communication", "keywords": ["chat", "comment", "message", "note"] },
