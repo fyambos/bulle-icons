@@ -655,6 +655,8 @@
   "play": { "category": "media", "keywords": ["start", "video", "watch", "run"] },
   "play-circle": { "category": "media", "keywords": ["start", "video", "watch"] },
   "play-circle-outline": { "category": "media", "keywords": ["start", "video", "watch"] },
+  "play-landscape": { "category": "media", "keywords": ["video", "horizontal video", "widescreen", "movie", "clip", "watch"] },
+  "play-landscape-outline": { "category": "media", "keywords": ["video", "horizontal video", "widescreen", "movie", "clip", "watch"] },
   "play-portrait": { "category": "media", "keywords": ["video", "vertical video", "short", "reel", "clip", "watch"] },
   "play-portrait-outline": { "category": "media", "keywords": ["video", "vertical video", "short", "reel", "clip", "watch"] },
   "play-smartphone": { "category": "media", "keywords": ["video", "vertical video", "short", "reel", "phone", "portrait", "watch"] },

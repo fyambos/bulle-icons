@@ -1149,5 +1149,8 @@
   "gif-fill": 60796,
   "ooc-fill": 60797,
   "earth-fill": 60798,
-  "earth-land": 60799
+  "earth-land": 60799,
+  "play-landscape": 60800,
+  "play-landscape-fill": 60801,
+  "play-landscape-outline": 60802
 }
