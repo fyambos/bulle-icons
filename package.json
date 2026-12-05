@@ -1,13 +1,19 @@
 {
   "name": "bulle-icons",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Open source icon font for web and React Native.",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/fyambos/bulle-icons.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fyambos/bulle-icons.git"
+  },
   "homepage": "https://github.com/fyambos/bulle-icons#readme",
   "bugs": "https://github.com/fyambos/bulle-icons/issues",
   "type": "module",
-  "sideEffects": ["./dist/bulle-icon.js", "./dist/bulle-icons.css"],
+  "sideEffects": [
+    "./dist/bulle-icon.js",
+    "./dist/bulle-icons.css"
+  ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -33,7 +39,14 @@
     "./icons.json": "./dist/icons.json",
     "./package.json": "./package.json"
   },
-  "files": ["dist", "!dist/site", "icons", "meta", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "!dist/site",
+    "icons",
+    "meta",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "node build/index.mjs",
     "lint:icons": "node tools/lint-icons.mjs",
@@ -42,7 +55,15 @@
     "demo": "node build/index.mjs && open dist/demo/index.html",
     "prepublishOnly": "npm run lint:icons && npm run build && npm test"
   },
-  "keywords": ["icons", "icon-font", "svg", "web-component", "ttf", "woff2", "bulle"],
+  "keywords": [
+    "icons",
+    "icon-font",
+    "svg",
+    "web-component",
+    "ttf",
+    "woff2",
+    "bulle"
+  ],
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "opentype.js": "^2.0.0",
@@ -54,5 +75,7 @@
     "ttf2woff": "^3.0.0",
     "ttf2woff2": "^8.0.1"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }
