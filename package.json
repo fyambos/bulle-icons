@@ -1,6 +1,6 @@
 {
   "name": "bulle-icons",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Open source icon font for web and React Native.",
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/fyambos/bulle-icons.git" },
