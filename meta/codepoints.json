@@ -1155,5 +1155,7 @@
   "bubble-add": 60803,
   "bubble-add-fill": 60804,
   "bubble-plus": 60805,
-  "bubble-plus-fill": 60806
+  "bubble-plus-fill": 60806,
+  "music": 60807,
+  "music-fill": 60808
 }

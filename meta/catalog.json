@@ -577,6 +577,7 @@
   "museum": { "category": "places", "keywords": ["gallery", "art", "history", "columns"] },
   "mushroom": { "category": "nature", "keywords": ["fungus", "toadstool", "food", "forest"] },
   "mushrooms": { "category": "nature", "keywords": ["fungi", "enchanted forest", "toadstool", "fairy"] },
+  "music": { "category": "media", "keywords": ["song", "audio", "melody", "sound", "musical notes"] },
   "music-note": { "category": "media", "keywords": ["song", "audio", "sound", "track", "melody", "musical note"] },
   "navigation": { "category": "places", "keywords": ["location", "gps", "direction", "compass", "my position"] },
   "nebula": { "category": "nature", "keywords": ["galaxy", "space", "spiral", "cosmos"] },
