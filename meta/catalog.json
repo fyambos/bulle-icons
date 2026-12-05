@@ -300,6 +300,7 @@
   "dots-circle": { "category": "interface", "keywords": ["more", "menu", "ellipsis", "options"] },
   "dots-vertical": { "category": "interface", "keywords": ["more", "menu", "ellipsis", "options", "kebab", "vertical"], "from": "dots", "rotate": 90 },
   "download": { "category": "arrows", "keywords": ["save", "import", "get"] },
+  "download-off": { "category": "arrows", "keywords": ["download", "remove", "offline", "delete"] },
   "dragon": { "category": "nature", "keywords": ["monster", "creature", "fantasy", "myth", "legend", "fire"] },
   "drop": { "category": "nature", "keywords": ["water", "liquid", "rain", "blood"] },
   "dumbbell": { "category": "objects", "keywords": ["fitness", "gym", "workout", "sport", "exercise"] },
