@@ -1176,5 +1176,10 @@
   "file-lock-fill": 60824,
   "image-plus": 60825,
   "people-plus": 60826,
-  "download-off": 60827
+  "download-off": 60827,
+  "shield-alert-fill": 60828,
+  "shield-crown-fill": 60829,
+  "shield-person-fill": 60830,
+  "shield-plus-fill": 60831,
+  "shield-x-fill": 60832
 }
