@@ -199,6 +199,7 @@
   "chevron-left": { "category": "arrows", "keywords": ["back", "previous", "caret"], "from": "chevron-up", "rotate": 270 },
   "chevron-right": { "category": "arrows", "keywords": ["next", "forward", "caret"], "from": "chevron-up", "rotate": 90 },
   "chevron-up": { "category": "arrows", "keywords": ["collapse", "less", "caret"] },
+  "chevron-up-down": { "category": "arrows", "keywords": ["select", "sort", "dropdown", "picker"] },
   "chevrons-down": { "category": "arrows", "keywords": ["expand", "bottom", "scroll down", "double"], "from": "chevrons-up", "rotate": 180 },
   "chevrons-left": { "category": "arrows", "keywords": ["first", "rewind", "previous", "double"], "from": "chevrons-up", "rotate": 270 },
   "chevrons-right": { "category": "arrows", "keywords": ["last", "skip", "next", "double"], "from": "chevrons-up", "rotate": 90 },
