@@ -1186,5 +1186,11 @@
   "heart-shield-fill": 60834,
   "person-squares": 60835,
   "person-squares-fill": 60836,
-  "person-squares-outline": 60837
+  "person-squares-outline": 60837,
+  "grid-3x3": 60838,
+  "grid-3x3-fill": 60839,
+  "grid-3x3-frame": 60840,
+  "grid-3x3-frame-fill": 60841,
+  "grid-frame": 60842,
+  "grid-frame-fill": 60843
 }
