@@ -642,6 +642,8 @@
   "person-plus": { "category": "people", "keywords": ["add user", "follow", "invite", "new member", "friend request"] },
   "person-square": { "category": "people", "keywords": ["user", "profile", "portrait", "contact"] },
   "person-square-outline": { "category": "people", "keywords": ["user", "profile", "portrait", "contact"] },
+  "person-squares": { "category": "people", "keywords": ["profiles", "accounts", "users", "contacts", "portraits"] },
+  "person-squares-outline": { "category": "people", "keywords": ["profiles", "accounts", "users", "contacts", "portraits"] },
   "person-woman": { "category": "people", "keywords": ["woman", "female", "restroom", "person"] },
   "person-x": { "category": "people", "keywords": ["user", "remove", "block", "unfriend", "kick"] },
   "phoenix": { "category": "nature", "keywords": ["fire bird", "rebirth", "fantasy", "eagle", "creature"] },
