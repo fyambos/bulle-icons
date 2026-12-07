@@ -3,4 +3,5 @@
   <circle cx="8" cy="11.9" r="1.25" fill="currentColor" stroke="none"/>
   <circle cx="12" cy="11.9" r="1.25" fill="currentColor" stroke="none"/>
   <circle cx="16" cy="11.9" r="1.25" fill="currentColor" stroke="none"/>
+  <path d="M4.45 19.58L4.58 19.06L4.79 18.84A0.3 0.3 0 0 0 5.17 19.2L4.97 19.42z" fill="currentColor" stroke="none"/>
 </svg>
