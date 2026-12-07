@@ -169,6 +169,7 @@
   "car": { "category": "places", "keywords": ["vehicle", "drive", "transport", "ride", "auto"] },
   "card": { "category": "interface", "keywords": ["callout", "text box", "block", "note", "panel"] },
   "card-suits": { "category": "objects", "keywords": ["heart", "spade", "club", "diamond", "casino"] },
+  "cards": { "category": "interface", "keywords": ["cards", "posts", "notes", "feed", "stack"] },
   "carousel": { "category": "interface", "keywords": ["slides", "gallery", "slider", "swipe"] },
   "carriage": { "category": "places", "keywords": ["wagon", "caravan", "covered wagon", "travel"] },
   "cart": { "category": "commerce", "keywords": ["shop", "basket", "buy", "checkout"] },
