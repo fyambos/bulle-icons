@@ -858,6 +858,8 @@
   "station": { "category": "places", "keywords": ["train", "railway", "metro", "subway"] },
   "steering-wheel": { "category": "places", "keywords": ["car", "drive", "driver", "vehicle"] },
   "stethoscope": { "category": "objects", "keywords": ["doctor", "health", "checkup", "medical"] },
+  "sticker": { "category": "objects", "keywords": ["emoji", "smile", "face", "peel"] },
+  "sticky-note": { "category": "objects", "keywords": ["note", "memo", "post it", "peel"] },
   "stop": { "category": "media", "keywords": ["stop", "end", "halt", "player"] },
   "stop-circle": { "category": "media", "keywords": ["stop", "end", "halt", "status"] },
   "store": { "category": "commerce", "keywords": ["shop", "market", "boutique", "business"] },

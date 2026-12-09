@@ -1203,5 +1203,7 @@
   "camera-plus-top": 60851,
   "envelope-plus-top": 60852,
   "image-plus-top": 60853,
-  "people-plus-top": 60854
+  "people-plus-top": 60854,
+  "sticker": 60855,
+  "sticky-note": 60856
 }
