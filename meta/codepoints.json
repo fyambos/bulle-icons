@@ -1206,5 +1206,9 @@
   "people-plus-top": 60854,
   "sticker": 60855,
   "sticky-note": 60856,
-  "card-fill": 60857
+  "card-fill": 60857,
+  "id-card-square": 60858,
+  "id-card-square-fill": 60859,
+  "id-cards-square": 60860,
+  "id-cards-square-fill": 60861
 }
