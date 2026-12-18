@@ -259,6 +259,7 @@
   "copyright": { "category": "text", "keywords": ["copyright", "rights", "license", "legal"] },
   "coral": { "category": "nature", "keywords": ["reef", "sea", "ocean", "underwater"] },
   "corner-down-left": { "category": "arrows", "keywords": ["return", "enter", "new line", "back"] },
+  "corner-up-left": { "category": "arrows", "keywords": ["reply", "back", "return", "up"] },
   "cosmic-cloud": { "category": "nature", "keywords": ["nebula", "space", "dream", "magic"] },
   "cpu": { "category": "objects", "keywords": ["processor", "chip", "hardware", "computer"] },
   "crab": { "category": "nature", "keywords": ["animal", "sea", "beach", "seafood", "cancer"] },
