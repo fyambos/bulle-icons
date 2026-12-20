@@ -1211,5 +1211,7 @@
   "id-card-square-fill": 60859,
   "id-cards-square": 60860,
   "id-cards-square-fill": 60861,
-  "corner-up-left": 60862
+  "corner-up-left": 60862,
+  "corner-down-right": 60863,
+  "corner-up-right": 60864
 }
