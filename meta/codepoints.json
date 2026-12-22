@@ -1214,5 +1214,19 @@
   "corner-up-left": 60862,
   "corner-down-right": 60863,
   "corner-up-right": 60864,
-  "list-reorder": 60865
+  "list-reorder": 60865,
+  "layout-template": 60866,
+  "grip-lines": 60867,
+  "align-bottom": 60868,
+  "align-middle": 60869,
+  "align-top": 60870,
+  "arrows-horizontal": 60871,
+  "arrows-vertical": 60872,
+  "columns-2": 60873,
+  "flip-horizontal": 60874,
+  "layer-back": 60875,
+  "layer-front": 60876,
+  "quote-bar": 60877,
+  "split": 60878,
+  "square-sharp": 60879
 }
