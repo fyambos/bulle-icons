@@ -552,6 +552,7 @@
   "list": { "category": "interface", "keywords": ["items", "bullets", "rows", "menu"] },
   "list-check": { "category": "text", "keywords": ["checklist", "tasks", "todo", "done"] },
   "list-details": { "category": "interface", "keywords": ["list", "thumbnails", "items", "details"] },
+  "list-reorder": { "category": "interface", "keywords": ["reorder", "sort", "move", "arrange", "order"] },
   "list-numbers": { "category": "text", "keywords": ["ordered list", "numbered", "steps", "ranking"] },
   "live-photo": { "category": "media", "keywords": ["motion photo", "animated", "moment", "live"] },
   "lock": { "category": "security", "keywords": ["locked", "private", "secure", "password", "security"] },

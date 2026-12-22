@@ -1213,5 +1213,6 @@
   "id-cards-square-fill": 60861,
   "corner-up-left": 60862,
   "corner-down-right": 60863,
-  "corner-up-right": 60864
+  "corner-up-right": 60864,
+  "list-reorder": 60865
 }
